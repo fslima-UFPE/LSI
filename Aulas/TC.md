@@ -21,5 +21,5 @@ next_class: "/LSI/Aulas/TC/A1"
 </ul>
 
 <p class="jt">
-  Para isso, é necessário utilizar uma ferramenta matemática de importância geral, chamada de <b>Cálculo Integral e Diferencial</b>. Sugerimos ao estudante ver a página sobre este tópico, disponível <a href="/LSI/Aulas/FM/A1" style="color: blue; font-style: italic;">aqui</a>, para o bom andamento do curso de Termodinâmica. Bons estudos!
+  Para isso, é necessário utilizar uma ferramenta matemática de importância geral, chamada de <b>Cálculo Diferencial e Integral</b>. Sugerimos ao estudante ver a página sobre este tópico, disponível <a href="/LSI/Aulas/FM/A1" style="color: blue; font-style: italic;">aqui</a>, para o bom andamento do curso de Termodinâmica. Bons estudos!
 </p>
